@@ -5,21 +5,21 @@
 class TfstateAudit < Formula
   desc "Terraform state history indexer and advisor"
   homepage "https://github.com/tuannh99/tfstate-audit"
-  version "0.0.1"
+  version "0.0.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tuannh99/tfstate-audit/releases/download/v0.0.1/tfstate-audit_0.0.1_darwin_amd64.tar.gz"
-      sha256 "81fca7ddc7752c67799fc01dea90c0396dfbb311610d72a81e97ea2b662b6fa4"
+      url "https://github.com/tuannh99/tfstate-audit/releases/download/v0.0.2/tfstate-audit_0.0.2_darwin_amd64.tar.gz"
+      sha256 "7c0ba559fe09906a94684d551651adb3ed131c0afd987f8e05a984db50140ce0"
 
       def install
         bin.install "tfstate-audit"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tuannh99/tfstate-audit/releases/download/v0.0.1/tfstate-audit_0.0.1_darwin_arm64.tar.gz"
-      sha256 "5b021af7bf38d8723f8d570b2857d62ebba63ef3cf91ec23190f59febf092fca"
+      url "https://github.com/tuannh99/tfstate-audit/releases/download/v0.0.2/tfstate-audit_0.0.2_darwin_arm64.tar.gz"
+      sha256 "b094f61a7e3aefb46413cdafb25dac0b9abb1254c0cc03febea46ef854698da8"
 
       def install
         bin.install "tfstate-audit"
@@ -29,15 +29,15 @@ class TfstateAudit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tuannh99/tfstate-audit/releases/download/v0.0.1/tfstate-audit_0.0.1_linux_amd64.tar.gz"
-      sha256 "597940d09600e7e078b816e89b00f75e0a9c584f3059d4336f9a0fcc339787a6"
+      url "https://github.com/tuannh99/tfstate-audit/releases/download/v0.0.2/tfstate-audit_0.0.2_linux_amd64.tar.gz"
+      sha256 "ec766d27f909600e59db2b3dd9e12517186c5c5cfb9f8d2e4ef5a7e34e796785"
       def install
         bin.install "tfstate-audit"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tuannh99/tfstate-audit/releases/download/v0.0.1/tfstate-audit_0.0.1_linux_arm64.tar.gz"
-      sha256 "6b7a0971444f8c7708aea940b4e8d4c00a33cf5100e954cd4e53373b3567d4a0"
+      url "https://github.com/tuannh99/tfstate-audit/releases/download/v0.0.2/tfstate-audit_0.0.2_linux_arm64.tar.gz"
+      sha256 "5dbb71f814958aa597e242401b86e2712f13062333518de7b98b7baed8d4f685"
       def install
         bin.install "tfstate-audit"
       end
